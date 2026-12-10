@@ -1,2 +1,3 @@
 jupyter==1.1.1
 pandas==3.1.1
+cmat @ git+https://github.com/EBIvariation/CMAT.git#egg=cmat
